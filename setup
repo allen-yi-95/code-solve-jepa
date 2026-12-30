@@ -1,0 +1,16 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+test "$(uname -s)-$(uname -m)" = Darwin-arm64 || { echo "The policy sandbox requires macOS on Apple Silicon." >&2; exit 2; }
+unset PYTHONHOME PYTHONPATH
+export UV_NO_CONFIG=1 UV_PYTHON_DOWNLOADS=never UV_LINK_MODE=copy
+mkdir -p sim/.cache/tmp
+export TMPDIR="$PWD/sim/.cache/tmp"
+python3.12 -IB sim/prepare.py
+for name in .venv .policy; do
+    env="sim/$name"
+    [ -d "$env" ] || uv venv --python python3.12 "$env"
+    spec=sim/requirements.lock
+    [ "$name" = .venv ] || spec=sim/policy.lock
+    uv pip sync --python "$env/bin/python" --only-binary=:all: --link-mode copy "$spec"
+done

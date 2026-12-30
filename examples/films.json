@@ -1,0 +1,141 @@
+{
+  "film_map_sha256": "20c15c95f49d3a8a86caf191da116a949280712b8561bdf363be832a18c82e28",
+  "films": {
+    "cube": {
+      "actions_sha256": "f257111f950084ba36ba632c8efda241bd6602430dcbfa99f612fd69feb38a0b",
+      "decisions": 502,
+      "delay": null,
+      "distribution": "iid",
+      "frames": 630,
+      "index": "strict2",
+      "index_sha256": "d8d00fca52fc2706024e430b642fd65120682032e594e2296d2d1ac37788c20d",
+      "min_contact_mm": -2.167141951418437,
+      "modules": {
+        "arm.py": "f6fc30db649e69e921f8ab1346c5d1f7e39e6aab94d39ccd5f5552a366d40714",
+        "policy.py": "6b4f1b677baf03c45b6006975fef23d988e90d21a3a90cfac7c80c623ca0f8d6",
+        "vision.py": "06de3bfcb729f9d1f6e79d5d70cca39b4576b07488285122f48c554bbd5e0ffc"
+      },
+      "receipts_sha256": "2fd7e7aac8f6280f5f4e7a741760f2ca54dedc5a99bf899802e8d47f360f7f17",
+      "score_sha256": "c6060f2d3a8fc5af3044398ff47d87fc927b8c725e8cdc5b8c25abe87e9436f2",
+      "seed": 0,
+      "steps": 12570,
+      "trace_sha256": "6807b00cdd2d84d58cfd70ce9af04bbfaf487298e7fb41a74877a67bd1ec050e",
+      "version": "V5",
+      "video_sha256": "84da0f6534baa1de10d686e417edc1d856d7fa9da486a3ad0cc2ed0bc33fb02f"
+    },
+    "earbud": {
+      "actions_sha256": "e8702e07013825d333d7e5a464140bc81a6b41b7e78b5a6ae777f8990da48cbc",
+      "decisions": 341,
+      "delay": null,
+      "distribution": "iid",
+      "frames": 177,
+      "index": "strict5",
+      "index_sha256": "f5c1a1ae04e1f2c4e819ffd0d9ea4eeaa2ab78b03c5fe2f6862195b2158332d6",
+      "min_contact_mm": -5.026865412297568,
+      "modules": {
+        "arm.py": "d97a8aa987567676adc293fc806f3173e8cafc7d879bd706952369b0d39745fd",
+        "policy.py": "58e51c8ccd2561b5e6a86537e27dad60459890a7081773e80db6bbbaa418a42f",
+        "vision.py": "8062c8de4e4e213833db1eaa9c3c4f34f3db79bff173b34358f44475c42daae5"
+      },
+      "receipts_sha256": "4640a18c4ce89d24bcafdc6e9a53bd95aebfbb625dd9fe52e54e1a186e2e20a5",
+      "score_sha256": "359effe19aa8e5749fa592ff4cab07157fdee507f127bd016d4a8c1be818aaf1",
+      "seed": 1,
+      "steps": 3520,
+      "trace_sha256": "5cc6c3dab2132dfc0e666f6f5f19755addeb339aea79fd594397b83b3a06abdc",
+      "version": "C16_6",
+      "video_sha256": "4056c7c8e405ac668490a73e85628485fccac64ca62c041b240bdabf0ae96c17"
+    },
+    "letter": {
+      "actions_sha256": "8f40f002f29a43f0dacde35742ed11b51ba23e45892a69a64c4a218cbcdaac74",
+      "decisions": 993,
+      "delay": null,
+      "distribution": "iid",
+      "frames": 1288,
+      "index": "strict4",
+      "index_sha256": "659dd1ddaa786d1261988af049d467ee00a7bb6478df41f37914e3538ccbe3a7",
+      "min_contact_mm": -1.3073750192458882,
+      "modules": {
+        "arm.py": "f6fc30db649e69e921f8ab1346c5d1f7e39e6aab94d39ccd5f5552a366d40714",
+        "policy.py": "2500e02754a996437e028620102c268a2c3c5ec1ec58410bc84d093a55752d80",
+        "servo.py": "0478f13327f3cca3e39c04444b4cfaaf223402f69dd7f926b56dbebe82057ec6",
+        "vision.py": "06de3bfcb729f9d1f6e79d5d70cca39b4576b07488285122f48c554bbd5e0ffc"
+      },
+      "receipts_sha256": "cdf7ec920e5c1f84960dac8b2bb44c0fa0872cf3d2713235c17930e705a0b26d",
+      "score_sha256": "19abdabe44c949ece2ac336cf883d9d5276834336b0b86bbbe1a0ac6472ca3b4",
+      "seed": 0,
+      "steps": 25737,
+      "trace_sha256": "45a36fda5f52a7bbc2d5466c00b2b8ab25cb1ad1270f4799249d7fb655840997",
+      "version": "Gentle B",
+      "video_sha256": "f93cb3628f883ccf59430346df5a2f5223931000f60ecb144b812306f26d2346"
+    },
+    "marker": {
+      "actions_sha256": "5be0959f39df036224dfcb514429a4c452eea3bced7e514ed2f6a3760f87b809",
+      "decisions": 490,
+      "delay": null,
+      "distribution": "iid",
+      "frames": 256,
+      "index": "strict2",
+      "index_sha256": "d8d00fca52fc2706024e430b642fd65120682032e594e2296d2d1ac37788c20d",
+      "min_contact_mm": -2.735516785847952,
+      "modules": {
+        "kinematics.py": "d4c4bcea07402acd206f71c269ef67a1544a0baceb552cbead0907ae462c01fa",
+        "policy.py": "70d1031f1cead49b4b4f33a7c4d2e131a6262e29fa0299932655a8258830b1de",
+        "vision.py": "88e2f391b6b00dc34a51ad1db10f2d0913f890c313f1033a21220396e3857265"
+      },
+      "receipts_sha256": "950e4ba9265025017c34226f2d78892a2203a4515caf280828b24a5df9790f7a",
+      "score_sha256": "e93fd8c8986fba0b2b3601bf82b455265a6c969ce7085c2292a9726cb44212c5",
+      "seed": 0,
+      "steps": 5090,
+      "trace_sha256": "b70a9adb1cd5c6ce583208ca0b46d62a55461cab83aa5ce01257ebad0f3456d3",
+      "version": "V3",
+      "video_sha256": "38d546c8cec32d511ab5f252e7528e730fa849e22da9d2ab0513ce635843945f"
+    },
+    "perturb": {
+      "actions_sha256": "fd7a43dc27db52004434f53b3e01440b22c9a8b702de923215cb4f0a7beb42c5",
+      "decisions": 1214,
+      "delay": 572,
+      "distribution": "iid",
+      "frames": 1610,
+      "index": "strict4",
+      "index_sha256": "659dd1ddaa786d1261988af049d467ee00a7bb6478df41f37914e3538ccbe3a7",
+      "min_contact_mm": -4.250871120104577,
+      "modules": {
+        "arm.py": "f6fc30db649e69e921f8ab1346c5d1f7e39e6aab94d39ccd5f5552a366d40714",
+        "policy.py": "2500e02754a996437e028620102c268a2c3c5ec1ec58410bc84d093a55752d80",
+        "servo.py": "0478f13327f3cca3e39c04444b4cfaaf223402f69dd7f926b56dbebe82057ec6",
+        "vision.py": "06de3bfcb729f9d1f6e79d5d70cca39b4576b07488285122f48c554bbd5e0ffc"
+      },
+      "receipts_sha256": "05cad1f6c6707fdb409f977202909cbfae0bc7e980155f65eeda72ebcfaed387",
+      "score_sha256": "c2c40907bc71c7dbb101c714e491e1fa639203ae810a525748a005dbaf7b9fd1",
+      "seed": 0,
+      "steps": 32178,
+      "trace_sha256": "276a2e5f2b0981d0e27ceca3b1706b5c617fc97943d11b3010859bde19b47b0d",
+      "version": "Gentle B",
+      "video_sha256": "32482034a1562ee13286bfd03e2c97594e2e32736b3607e6dbcf365db495c141"
+    }
+  },
+  "overview_sha256": "bd7dca504c40dbb2279716ab007e14e896300e7ed87024ef6042ab8c1b523195",
+  "policy_archive_sha256": "09ee4f008b88241de3d10684013b8242692d5d0183d1c473edba7a538b7c7410",
+  "source_runtime": {
+    "hashes": {
+      "assets.json": "567dddf72095d44d18f9fa07f8ca9b55fcc1c74a625d8f5eee5b98f88561d846",
+      "bridge.py": "69edb25fc11f8b8fff20f129bcc8db24577bdd3c67c626aec211b46d9a932071",
+      "calibration.py": "611f2781f8b020f85388bfb1fb50c5279a1e61fbe33788504f3013a82f0b7251",
+      "canonical/benchmark.py": "ef878443b9301ce49bdabb53c96bb3debc4807805ca1d9e4d889b0b20c572854",
+      "canonical/shaped_cube.py": "847a9a95ee5b361260b6920ca2ccc80e2463ddf577865e6cd8960efd0ae5914f",
+      "canonical/shaped_letters.py": "d56de54c61c06a4b5fe8e68ff1cd04fb13e3e857e16a173d6459ecbc06fb9df1",
+      "canonical/shaped_props.py": "e1565850e27c397e202aad557f77978df7c9d91e8d6e7f13e633f8cacf2b017f",
+      "cli.py": "aa4f4f74ba489f63e28ab0da5a20fc7b0d3ad5ddd454b00cc9706c26593aaa19",
+      "engine.py": "d21be3f91a5e44a2bfa710d72f2ada00ea516b00792bf5e2cd4b2c65cc7ddcd2",
+      "isolated.py": "f12c1df74692d43a5a9c606b7c0684082b09152098a0b3d4c1fa0816beb4cb78",
+      "original.py": "cb0350287b4716d4430b44849a058f675f17b516404994f6720db35da053aacc",
+      "policy.lock": "d319e24abe83febd88567ea21dda7c65b88286f02c7301043b5a3f01d5df34a8",
+      "requirements.lock": "19d5f259e20c1ec7861f478b9e4e91b3eb836763adfe8a5d07403e3ef02a9b59",
+      "sandbox.sb": "449a20ea309a374193bccea27c6fd8ce83272bd81dac9439a377ae89095e3f5b"
+    },
+    "mujoco": "4.1.0",
+    "numpy": "2.6.0",
+    "platform": "macOS-26.7.3-arm64-arm-64bit",
+    "python": "3.12.10"
+  }
+}

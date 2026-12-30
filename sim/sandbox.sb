@@ -1,0 +1,9 @@
+(version 1)
+(deny default)
+(allow sysctl-read)
+(allow file-read* file-map-executable
+ (subpath "/System/Library") (subpath "/usr/lib") (subpath "/usr/share")
+ (subpath "/opt/homebrew/Cellar") (subpath "/opt/homebrew/opt")
+ (subpath (param "VENV")) (subpath (param "CODE"))
+ (literal "/dev/null") (literal "/dev/urandom") (literal "/dev/random")
+ (subpath "/private/var/db/timezone"))

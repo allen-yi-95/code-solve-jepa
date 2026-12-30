@@ -1,0 +1,10 @@
+.local/
+.cache/
+.venv/
+.policy/
+__pycache__/
+*.pyc
+sim/canonical/robot-stock/
+runs/
+.DS_Store
+MUJOCO_LOG.TXT
